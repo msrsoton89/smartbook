@@ -1,0 +1,20 @@
+{
+  "name": "SmartBook — Personal Phonebook",
+  "short_name": "SmartBook",
+  "description": "আপনার ব্যক্তিগত স্মার্ট ফোনবুক",
+  "lang": "bn",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f7f5",
+  "theme_color": "#087f5b",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
